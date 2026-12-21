@@ -1,5 +1,7 @@
 # SpinTux 🐧
 
+[Download SpinTux v1.0.0](https://github.com/weezerman96/Spintux/releases/latest)
+
 A lightweight Linux terminal application featuring a smoothly rotating 3D Tux penguin, customisable accessories, and multiple rendering backends.
 
 Designed for Linux enthusiasts, terminal customisation, desktop ricing, or anyone who simply wants a spinning penguin in their terminal.
